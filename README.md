@@ -5,6 +5,8 @@ Der ETF-Radar vergleicht jeden Tag 15 ETFs auf globale MSCI-Sektoren und -Faktor
 Dieses Repository ist der Almanach zum ETF-Radar. Es erklärt, wie gerechnet wird, zeigt den Rückblick seit 2002, sammelt die Prüfberichte und beantwortet Fragen. Es enthält keinen Programmcode und keine Kursdaten.
 
 > **Keine Anlageberatung.** Alle Zahlen beschreiben die Vergangenheit und sind eine Modellrechnung. Vergangene Wertentwicklung ist kein verlässlicher Hinweis auf künftige Ergebnisse. Kosten sind nur im Rückblick berücksichtigt, Steuern nur als Schätzung im [Prüfbericht](pruefbericht.md#steuern).
+>
+> **Hinweis auf eigene Interessen.** Ich lege eigenes Geld nach einem der beiden ETF-Mixe an und halte deshalb ETFs auf die dort gezeigten Indizes.
 
 Der ETF-Mix Fokus hieß bis November 2026 ETF-Radar-Mix, der ETF-Mix Balance lief bis dahin als Vergleichsregel ‚3 beste mit Trend‘.
 
