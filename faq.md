@@ -75,7 +75,7 @@ In den langen Abstürzen 2002 und 2008 fiel Fokus weniger tief als der MSCI Worl
 
 ## Kann man zwischen Fokus und Balance wechseln, je nachdem wer gerade vorn liegt?
 
-Im Rückblick hat das nicht geholfen. Wer jeweils der Regel folgte, die in den letzten 12 Monaten vorn lag, kam auf 9,4% im Jahr und damit schlechter weg als mit Fokus oder Balance allein. Ob Fokus als Nächstes vorn liegt, lässt sich aus seinem bisherigen Vorsprung kaum ablesen. 16 Wechselregeln wurden geprüft, die beste kam auf 11,3%, aber dieser Wert ist beim Durchprobieren so vieler Regeln auch ohne echten Vorteil zu erwarten. Alle Regeln und Prüfungen stehen im [Prüfbericht zu Wechsel und Kombi](varianten.md).
+Im Rückblick hat das nicht geholfen. Wer jeweils der Regel folgte, die in den letzten 12 Monaten vorn lag, kam auf 9,4% im Jahr und damit schlechter weg als mit Fokus oder Balance allein. Ob Fokus als Nächstes vorn liegt, lässt sich aus seinem bisherigen Vorsprung kaum ablesen. 16 Wechselregeln wurden geprüft, die beste kam auf 11,3%, aber dieser Wert ist beim Durchprobieren so vieler Regeln auch ohne echten Vorteil zu erwarten. Eine zweite Prüfung mit 21 Regeln und US-Daten ab 1928 bestätigt das, keine Regel bestand in beiden Datensätzen. Alle Regeln und Prüfungen stehen im [Prüfbericht zu Wechsel und Kombi](varianten.md).
 
 ## Was ist die Kombi aus Fokus und Balance?
 
