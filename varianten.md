@@ -9,6 +9,8 @@ Der [erste Prüfbericht](pruefbericht.md) hat gezeigt, dass der ETF-Mix Fokus un
 
 > Keine Anlageberatung. Alle Zahlen beschreiben die Vergangenheit und sind eine Modellrechnung. Je mehr Regeln man an denselben Daten ausprobiert, desto eher sieht eine davon zufällig gut aus. Diese Seite nennt deshalb jede getestete Regel, auch die schlechten.
 
+> **Nachtrag vom 25.12.2026.** Alle größten Verluste auf dieser Seite sind von Monatsende zu Monatsende gemessen. An Tagesschlussständen waren es nach Kosten 32,5% bei Fokus (Februar bis März 2020), 19,1% bei Balance (Oktober bis Dezember 2018) und 53,6% beim MSCI World.
+
 ## Kurzfassung
 
 | Frage | Ergebnis |

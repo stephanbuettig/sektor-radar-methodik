@@ -21,7 +21,7 @@ Netto mit Kauf am Handelstag nach dem Monatsende, tatsächlichem EZB-Einlagesatz
 | MSCI World | +478,9% | 7,3% | 51,7% |
 | alle 15 gleich | +532,1% | 7,7% | 47,6% |
 
-Größter Verlust gemessen von Monatsende zu Monatsende. Jahr für Jahr stehen die Werte in der [Gegenrechnung](gegenrechnung.md#jahr-für-jahr), die Prüfung aller Zahlen im [Prüfbericht](pruefbericht.md).
+Größter Verlust gemessen von Monatsende zu Monatsende. An Tagesschlussständen sind es 32,5% bei Fokus, 19,1% bei Balance und 53,6% beim MSCI World. Jahr für Jahr stehen die Werte in der [Gegenrechnung](gegenrechnung.md#jahr-für-jahr), die Prüfung aller Zahlen im [Prüfbericht](pruefbericht.md).
 
 ## Kapitelregel
 
@@ -78,7 +78,7 @@ Die Regel ist eine Lesehilfe und kein Teil der Rechnung.
 ## Befunde
 
 - **Vorsprung über 25 Jahre.** Fokus kam netto auf 10,3% im Jahr, der MSCI World auf 7,3%, alle 15 gleich gewichtet auf 7,7%. Der ETF-Mix Balance kam auf 10,2%. Gesichert ist der Vorsprung nicht ([Prüfbericht](pruefbericht.md#was-nicht-signifikant-bedeutet)).
-- **Kleinerer Verlust in Krisen.** Der größte Verlust lag bei Fokus bei 23,7%, beim MSCI World bei 51,7%. 2002 brachte Fokus +1,5% gegen −32,2%, 2008 −13,5% gegen −37,8%. In 35 Monaten stand er im Geldmarkt, in 47 Monaten bestand keine Mischung.
+- **Kleinerer Verlust in Krisen.** Der größte Verlust lag von Monatsende zu Monatsende bei Fokus bei 23,7%, beim MSCI World bei 51,7%. 2002 brachte Fokus +1,5% gegen −32,2%, 2008 −13,5% gegen −37,8%. In 35 Monaten stand er im Geldmarkt, in 47 Monaten bestand keine Mischung.
 - **Der Preis der Absicherung.** Nach Tiefpunkten kehrt die Regel spät zurück. 2009 brachte Fokus +15,5% gegen +25,7%, 2019 +15,7% gegen +29,8%. Auch 2015, 2021 und 2023 lag er deutlich zurück.
 - **Wer Fokus trägt.** Im Schnitt aller Monate Geldmarkt 12%, Value 11%, Basis-Konsumgüter 8%, Versorger 8%, Technologie 8%, Zyklischer Konsum 7%. Qualität kam fast nie vor.
 - **Wenige Bausteine.** In 102 Monaten bestand Fokus aus einem einzigen ETF, in 122 aus zwei und nur in 20 aus drei. Das erklärt die starken Ausschläge in beide Richtungen.

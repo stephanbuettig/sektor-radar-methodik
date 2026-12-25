@@ -21,7 +21,7 @@ Ergebnis vom 31.12.2001 bis 30.10.2026, 298 Monate, nach Kosten:
 | alle 15 zu gleichen Teilen | +532,1% | 7,7% | 47,6% |
 | ETF-Mix Balance | +1.021,6% | 10,2% | 14,3% |
 
-\*gemessen von Monatsende zu Monatsende
+\*gemessen von Monatsende zu Monatsende. An Tagesschlussständen sind es 32,5% bei Fokus, 19,1% bei Balance und 53,6% beim MSCI World ([Methodik, Abschnitt 11](methodik.md#11-rückblick)).
 
 Vor Kosten und mit Kauf zum Schlussstand des Monatsendes wären es für Fokus +1.545,4% oder 11,9% im Jahr. Die LinkedIn-Folie zeigt nur die Zeit seit Ende Januar 2024, auf 100 umgestellt. Dort stehen +86,5% für Fokus, +51,0% für den MSCI World, +49,1% für alle 15 gleich und +53,3% für Balance.
 
@@ -59,7 +59,7 @@ Jedes Jahr umfasst die Haltemonate Januar bis Dezember, nach Kosten. Der ETF-Mix
 | 2025 | +5,9% | +6,6% | +6,4% | +6,8% |
 | 2026 (bis Oktober) | +39,8% | +16,5% | +19,1% | +15,0% |
 
-In 11 der 24 vollen Jahre lag Fokus vor dem MSCI World. Der Vorsprung über die ganze Zeit kommt vor allem aus den Abstürzen 2002 und 2008, in denen die Trendregel ausgestiegen ist.
+In 11 der 24 vollen Jahre lag Fokus vor dem MSCI World. Der Vorsprung über die ganze Zeit kommt vor allem aus den Abstürzen 2002 und 2008, in denen Fokus überwiegend im Geldmarkt stand. Meist bestand keine Mischung die Prüfungen und der MSCI World lag unter seinem Durchschnitt. Die Trendregel auf die eigene Mischung griff nur an zwei Monatsenden, Januar und Februar 2008.
 
 ## Die letzten 36 Monate
 
@@ -121,9 +121,9 @@ Dafür wurde der Rückblick mit denselben Indexständen und Kosten fünfmal gere
 | ohne Trendregel | +840,3% | 9,4% | 50,1% | 47 | +94,8% |
 | *zum Vergleich:* MSCI World | +478,9% | 7,3% | 51,7% | | +51,0% |
 
-\*gemessen von Monatsende zu Monatsende. Auch ohne Trendregel gibt es Monate in MSCI World oder Geldmarkt, nämlich wenn keine Mischung die Prüfungen besteht.
+\*gemessen von Monatsende zu Monatsende. Auch ohne Trendregel gibt es Monate in MSCI World oder Geldmarkt, nämlich wenn keine Mischung die Prüfungen besteht. Dann galt in dieser Zeile immer der MSCI World, nie der Geldmarkt.
 
-**Ergebnis.** Mit Trendregel lag der größte Verlust bei 20,7 bis 23,7%, ohne sie bei 50,1%, fast so tief wie beim MSCI World. Die Rendite unterscheidet sich zwischen 6 und 12 Monaten kaum (10,1 bis 10,3% im Jahr). Die Wahl von 10 Monaten ist damit kein Glückstreffer, aber auch nicht besser als 8 oder 12 Monate.
+**Ergebnis.** Mit Trendregel lag der größte Verlust bei 20,7 bis 23,7%, ohne sie bei 50,1%, fast so tief wie beim MSCI World. Der Unterschied kommt fast ganz aus den 47 Monatsenden ohne gültige Mischung, an denen mit Trendregel bei fallendem Markt der Geldmarkt gilt. Auf die eigene Mischung griff die Regel nur an 7 von 299 Monatsenden ([Methodik, Abschnitt 10](methodik.md#10-trendregel)). Die Rendite unterscheidet sich zwischen 6 und 12 Monaten kaum (10,1 bis 10,3% im Jahr). Die Wahl von 10 Monaten ist damit kein Glückstreffer, aber auch nicht besser als 8 oder 12 Monate.
 
 **Einschränkung.** Der lange Zeitraum enthält echte Abwärtsphasen, in denen die Regel ihren Zweck erfüllt hat. 2008 verlor Fokus 13,5% statt 37,8% beim MSCI World. Der Preis sind verpasste Erholungen. 2009 blieb Fokus nach der Finanzkrise bis Ende Mai im Geldmarkt und lag am Jahresende 10 Prozentpunkte hinter dem MSCI World. Auch 2019 und 2023 lag er deutlich zurück. Die Einstellungen sind erst 2026 gewählt worden.
 
