@@ -6,7 +6,7 @@ Dieses Repository ist der Almanach zum ETF-Radar. Es erklärt, wie gerechnet wir
 
 > **Keine Anlageberatung.** Alle Zahlen beschreiben die Vergangenheit und sind eine Modellrechnung. Vergangene Wertentwicklung ist kein verlässlicher Hinweis auf künftige Ergebnisse. Kosten sind nur im Rückblick berücksichtigt, Steuern nur als Schätzung im [Prüfbericht](pruefbericht.md#steuern).
 >
-> **Hinweis auf eigene Interessen.** Ich lege eigenes Geld nach einem der beiden ETF-Mixe an und halte deshalb ETFs auf die dort gezeigten Indizes.
+> Ich lege selbst Geld nach den gezeigten Zusammenstellungen an.
 
 Der ETF-Mix Fokus hieß bis November 2026 ETF-Radar-Mix, der ETF-Mix Balance lief bis dahin als Vergleichsregel ‚3 beste mit Trend‘.
 
