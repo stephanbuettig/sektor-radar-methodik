@@ -9,6 +9,8 @@ Diese Seite prüft, ob die Zahlen des ETF-Radars stimmen, ob der Rückblick so g
 
 > Keine Anlageberatung. Alle Zahlen beschreiben die Vergangenheit und sind eine Modellrechnung. Vergangene Wertentwicklung ist kein verlässlicher Hinweis auf künftige Ergebnisse. Die Einstellungen wurden 2026 festgelegt, als der Zeitraum bekannt war. Der Rückblick ist deshalb eher zu gut als zu schlecht.
 
+> **Nachtrag vom 25.12.2026.** Alle größten Verluste auf dieser Seite sind von Monatsende zu Monatsende gemessen. An Tagesschlussständen waren es nach Kosten 32,5% bei Fokus (Februar bis März 2020), 19,1% bei Balance (Oktober bis Dezember 2018) und 53,6% beim MSCI World. Außerdem kommt der Schutz von Fokus überwiegend aus Monatsenden ohne gültige Mischung (47 von 299) und selten aus der Trendregel auf die eigene Mischung (7 von 299). Der Zufallstest ist kein Beleg für einen echten Vorteil. Einzelheiten in der [Methodik](methodik.md), Abschnitte 8, 10 und 11.
+
 ## Kurzfassung
 
 | Frage | Ergebnis |
@@ -19,7 +21,7 @@ Diese Seite prüft, ob die Zahlen des ETF-Radars stimmen, ob der Rückblick so g
 | Rechnet der Rückblick wie der laufende Betrieb? | Ja. An jedem Monatsende läuft dieselbe Suche mit denselben Prüfungen und nur mit den Daten bis zu diesem Tag. Gekauft wird am Handelstag danach. |
 | Schlägt Fokus den MSCI World? | Im Rückblick ja, netto um 2,9 Prozentpunkte im Jahr. Statistisch gesichert ist das nicht. |
 | Ist die aufwendige Suche von Fokus besser als die einfache Regel von Balance? | Über 25 Jahre nein. Balance kam auf fast dieselbe Rendite, mit kleinerem größtem Verlust. Seit 2014 lag Fokus vorn. |
-| Was ist gut belegt? | Der Schutz vor großen Verlusten. Alle Regeln mit Trendfilter verloren höchstens 14 bis 24%, der MSCI World 52%. |
+| Was ist gut belegt? | Der Schutz vor großen Verlusten. Alle Regeln mit Trendfilter verloren von Monatsende zu Monatsende höchstens 14 bis 24%, der MSCI World 52%. |
 | Was fehlt in den Zahlen? | Steuern. Im deutschen Privatdepot kosten sie bei monatlicher Umschichtung schätzungsweise 1,6 Prozentpunkte im Jahr. |
 
 ## Wie geprüft wurde

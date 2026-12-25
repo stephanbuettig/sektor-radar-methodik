@@ -5,6 +5,8 @@ Der ETF-Radar vergleicht jeden Tag 15 ETFs auf globale MSCI-Sektoren und -Faktor
 Dieses Repository ist der Almanach zum ETF-Radar. Es erklärt, wie gerechnet wird, zeigt den Rückblick seit 2002, sammelt die Prüfberichte und beantwortet Fragen. Es enthält keinen Programmcode und keine Kursdaten.
 
 > **Keine Anlageberatung.** Alle Zahlen beschreiben die Vergangenheit und sind eine Modellrechnung. Vergangene Wertentwicklung ist kein verlässlicher Hinweis auf künftige Ergebnisse. Kosten sind nur im Rückblick berücksichtigt, Steuern nur als Schätzung im [Prüfbericht](pruefbericht.md#steuern).
+>
+> Ich lege selbst Geld nach den gezeigten Zusammenstellungen an.
 
 Der ETF-Mix Fokus hieß bis November 2026 ETF-Radar-Mix, der ETF-Mix Balance lief bis dahin als Vergleichsregel ‚3 beste mit Trend‘.
 
@@ -54,8 +56,8 @@ Jeder Prüfbericht bleibt mit seinem Datum stehen. Spätere Berichte ergänzen i
 1. **15 Sektoren und Faktoren und der MSCI World.** Täglich die Indexstände von MSCI (Net Total Return in Euro), vor ETF-Kosten. Fehlt ein Indexstand, springen Schlusskurse der ETFs von ARIVA.DE ein.
 2. **Rendite je Schwankung.** Rendite über dem Zins geteilt durch die Schwankung der letzten 12 Monate (Sharpe Ratio). Für den ETF-Mix Fokus werden alle 32.767 Kombinationen der 15 ETFs geprüft.
 3. **Einfach vor kompliziert.** Unter allen Mischungen mit mindestens 95% der besten Rendite je Schwankung gewinnt die mit den wenigsten ETFs.
-4. **Zufallstest.** Die 12 Monate werden 1.000-mal in 10-Tage-Stücken neu gemischt. Fokus muss in mindestens 95% dieser Fälle mehr Rendite je Schwankung haben als der MSCI World. Dazu kommt eine Korrektur dafür, dass viele Mischungen probiert wurden.
-5. **Trendregel.** Fällt Fokus unter den Durchschnitt seiner letzten 10 Monatsschlusskurse, gilt der MSCI World. Liegt auch der unter seinem Durchschnitt, gilt der Geldmarkt, verzinst wie der EZB-Einlagesatz, etwa über einen Geldmarkt-ETF oder Tagesgeld. Die 10 Monate stammen aus einer Studie von Mebane Faber (2007).
+4. **Zufallstest.** Die 12 Monate werden 1.000-mal in 10-Tage-Stücken neu gemischt. Fokus muss in mindestens 95% dieser Fälle mehr Rendite je Schwankung haben als der MSCI World. Das zeigt nur, ob der Vorsprung an wenigen Tagen hängt. Ein Beleg für einen echten Vorteil ist es nicht, weil Suche und Test dieselben 12 Monate nutzen ([Methodik, Abschnitt 8](methodik.md#8-gegenprobe-mit-stichproben)).
+5. **Trendregel.** Fällt Fokus unter den Durchschnitt seiner letzten 10 Monatsschlusskurse, gilt der MSCI World. Liegt auch der unter seinem Durchschnitt, gilt der Geldmarkt, verzinst wie der EZB-Einlagesatz, etwa über einen Geldmarkt-ETF oder Tagesgeld. Dasselbe Ausweichziel gilt, wenn keine Mischung die Prüfungen besteht. Das kommt viel öfter vor (47 gegen 7 von 299 Monatsenden). Die 10 Monate stammen aus einer Studie von Mebane Faber (2007).
 6. **ETF-Mix Balance.** Ein eigener Mix neben Fokus. Er hält die 3 Indizes mit der höchsten 12-Monats-Rendite zu gleichen Teilen. Liegt der MSCI World unter seinem Durchschnitt der letzten 10 Monatsenden, gilt der Geldmarkt. Balance ist breiter gestreut als Fokus und schwankt weniger.
 
 ## Stand

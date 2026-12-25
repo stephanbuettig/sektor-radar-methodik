@@ -10,7 +10,7 @@ Der ETF-Mix Fokus hieß bis November 2026 ETF-Radar-Mix, der ETF-Mix Balance lie
 
 ## Die Idee in Kürze
 
-Der MSCI World ist der Maßstab, an dem sich jede Aufteilung messen lassen muss. Der Radar sucht jeden Tag die Mischung aus 15 Sektor- und Faktor-ETFs, die in den letzten 12 Monaten am meisten Rendite je Schwankung gebracht hat, und zwar mit so wenigen ETFs wie möglich. Diese Mischung heißt **ETF-Mix Fokus**, sie wird am Ende jedes Monats neu bestimmt und einen Monat gehalten. Danach prüft er mit Zufallsstichproben und einer Trendregel, ob das Ergebnis belastbar oder nur Glück war. Gleichrangig daneben steht der **ETF-Mix Balance**, der jeden Monat die drei Indizes mit der höchsten Rendite der letzten 12 Monate zu gleichen Teilen hält. Die Abschnitte 3 bis 10 beschreiben Fokus, Balance steht in Abschnitt 11.
+Der MSCI World ist der Maßstab, an dem sich jede Aufteilung messen lassen muss. Der Radar sucht jeden Tag die Mischung aus 15 Sektor- und Faktor-ETFs, die in den letzten 12 Monaten am meisten Rendite je Schwankung gebracht hat, und zwar mit so wenigen ETFs wie möglich. Diese Mischung heißt **ETF-Mix Fokus**, sie wird am Ende jedes Monats neu bestimmt und einen Monat gehalten. Danach prüft er mit Zufallsstichproben, ob der Vorsprung an wenigen Tagen hängt, und mit einer Trendregel, ob er investiert bleibt. Glück schließt das nicht aus (Abschnitt 8). Gleichrangig daneben steht der **ETF-Mix Balance**, der jeden Monat die drei Indizes mit der höchsten Rendite der letzten 12 Monate zu gleichen Teilen hält. Die Abschnitte 3 bis 10 beschreiben Fokus, Balance steht in Abschnitt 11.
 
 ## 1. Die 15 ETFs und der MSCI World
 
@@ -102,17 +102,19 @@ Am 30.10.2026 lag die bestmögliche Rendite je Schwankung bei 4,15. Die beste Mi
 
 ## 8. Gegenprobe mit Stichproben
 
-Ein einzelnes Jahr kann Zufall sein. Deshalb baut der Radar 1.000 neue Jahre aus denselben Daten. Er schneidet die Tagesrenditen in Blöcke von 10 Handelstagen und setzt zufällig gezogene Blöcke zu einem neuen Jahr zusammen (Block-Bootstrap). Die Blöcke erhalten kurze Zusammenhänge wie ein paar schwache Tage hintereinander.
+Ein Vorsprung kann an wenigen guten Tagen hängen. Um das zu prüfen, baut der Radar 1.000 neue Jahre aus denselben Daten. Er schneidet die Tagesrenditen in Blöcke von 10 Handelstagen und setzt zufällig gezogene Blöcke zu einem neuen Jahr zusammen (Block-Bootstrap). Die Blöcke erhalten kurze Zusammenhänge wie ein paar schwache Tage hintereinander.
 
 In jedem der 1.000 Jahre wird die Rendite je Schwankung der Mischung mit der des MSCI World verglichen. Der Anteil der Siege ist das Ergebnis des Zufallstests, am 30.10.2026 waren es 99,3 %, also 993 von 1.000. Eine Mischung braucht mindestens 95 %.
 
+**Was der Test nicht zeigt.** Gesucht und geprüft wird an denselben 12 Monaten. Fokus ist die beste von sehr vielen Mischungen aus genau diesem Jahr, deshalb liegt er auch in neu gemischten Fassungen dieses Jahres meistens vorn. Die Prüfung vom 25.12.2026 hat das gemessen. In 598 künstlichen Jahren aus den echten Tagesrenditen, in denen kein Index einen echten Vorteil gegenüber dem MSCI World hatte, fand die Suche trotzdem in 71 % der Fälle eine Mischung, die den Test besteht (je 500 Stichproben). Mit den echten Daten waren es 252 von 299 Monatsenden, also 84 %. Ein bestandener Zufallstest ist deshalb kein Beleg für einen echten Vorteil. Er sortiert nur Mischungen aus, deren Vorsprung schon im selben Jahr an wenigen Tagen hängt.
+
 Aus denselben Stichproben stammt die **Bandbreite**. Der Radar sucht in jedem Stichprobenjahr die beste Aufteilung der gewählten ETFs und zeigt, in welchem Bereich der Anteil meistens lag. Am 30.10.2026 lag der Anteil von Value meistens zwischen 26 und 60 %, von Energie zwischen 19 und 45 % und von Gesundheit zwischen 5 und 43 %. Liegt die aktuelle Aufteilung in diesem Bereich, lohnt kein Umschichten wegen kleiner Verschiebungen.
 
-## 9. Glück oder Können: PSR und DSR
+## 9. PSR und DSR
 
-Die **Probabilistic Sharpe Ratio (PSR)** schätzt, wie wahrscheinlich der Vorsprung der Mischung gegenüber dem MSCI World wirklich größer als null ist. Sie berücksichtigt, wie lang die Datenreihe ist und ob die Renditen schief verteilt sind oder dicke Ränder haben.
+Die **Probabilistic Sharpe Ratio (PSR)** schätzt, wie wahrscheinlich die Mischung im Mittel wirklich mehr Rendite bringt als der MSCI World. Gerechnet wird mit der Differenz der Tagesrenditen, also Mischung minus MSCI World, und mit der Sharpe Ratio dieser Differenz. Geprüft wird damit mehr Rendite, nicht mehr Rendite je Schwankung. Eine Mischung, die ruhiger läuft und gleich viel bringt, bekommt hier keinen Vorteil. Die PSR berücksichtigt, wie lang die Datenreihe ist und ob die Renditen schief verteilt sind oder dicke Ränder haben.
 
-Wer sehr viele Mischungen durchprobiert, findet fast immer eine, die zufällig gut aussieht. Die **Deflated Sharpe Ratio (DSR)** rechnet das heraus. Sie hebt die Messlatte auf den Wert, den der beste von vielen reinen Zufallsversuchen erreichen würde. Als Zahl der Versuche zählen alle Kombinationen mit bis zu drei ETFs, also 15 + 105 + 455 = 575, jeweils mit ihrer besten Aufteilung im Grobraster. Am 30.10.2026 lag die DSR bei 94,5 %.
+Wer sehr viele Mischungen durchprobiert, findet fast immer eine, die zufällig gut aussieht. Die **Deflated Sharpe Ratio (DSR)** zieht dafür etwas ab. Sie hebt die Messlatte auf den Wert, den der beste von vielen reinen Zufallsversuchen erreichen würde. Als Zahl der Versuche zählen alle Kombinationen mit bis zu drei ETFs, also 15 + 105 + 455 = 575, jeweils mit ihrer besten Aufteilung im Grobraster. Am 30.10.2026 lag die DSR bei 94,5 %. Das ist die geschätzte Wahrscheinlichkeit, dass Fokus in diesen 12 Monaten mehr Rendite brachte als der MSCI World, nachdem die Auswahl aus 575 Mischungen berücksichtigt ist. Auch die DSR stützt sich nur auf dasselbe Jahr, aus dem Fokus ausgesucht wird.
 
 ## 10. Trendregel
 
@@ -120,7 +122,11 @@ Die Regel folgt Mebane Faber (2007), der 10 Monatsschlusskurse als Durchschnitt 
 
 Dasselbe Ausweichziel gilt, wenn an einem Monatsende keine Mischung alle Prüfungen besteht. Der MSCI World ist dabei nur so lange der sichere Hafen, wie er selbst über seinem Durchschnitt der letzten 10 Monate liegt. Liegt auch er darunter, wechselt die Regel in den Geldmarkt, verzinst wie der EZB-Einlagesatz, etwa über einen Geldmarkt-ETF oder Tagesgeld. Bis November 2026 galt in beiden Fällen fest der MSCI World. Im Rückblick ab Dezember 2001 senkt die neue Regel den größten Verlust von 48,9 % auf 23,6 %, etwa in der Baisse 2002/03 und in der Finanzkrise 2008/09. In ruhigen Jahren kostet sie Rendite, wenn sie im Geldmarkt sitzt, während der Markt steigt. Seit Januar 2024 brachte Fokus deshalb +93,9 % statt +105,1 %.
 
-Die Idee dahinter ist schlicht. Lange Abwärtsphasen beginnen selten aus heiterem Himmel, und wer unter einem fallenden Durchschnitt aussteigt, verpasst die größten Verluste. Der Preis sind Fehlsignale in Seitwärtsphasen. Am 30.10.2026 lag die Mischung 16,0 % über ihrem Durchschnitt der letzten 10 Monate. Ob 10 Monate auch für diese 15 ETFs passen, zeigt die [Gegenrechnung](gegenrechnung.md) mit 6, 8, 10 und 12 Monaten.
+**Woher der Schutz kommt.** Die Trendregel auf die eigene Mischung greift fast nie, von Dezember 2001 bis Oktober 2026 an 7 von 299 Monatsenden. Der Grund liegt in der Auswahl. Fokus wird nach einem guten Lauf ausgesucht und liegt deshalb fast immer über seinem Durchschnitt. Der Schutz kommt überwiegend aus den 47 Monatsenden, an denen keine Mischung die Prüfungen bestand. An 28 davon lag auch der MSCI World unter seinem Durchschnitt, dann galt der Geldmarkt. 2002 traf das auf 8 der 12 Monatsenden zu, die für das Jahr zählen, 2008 auf 6 ohne gültige Mischung und 2 mit Trendbruch.
+
+Eine Gegenprobe nach Kosten zeigt den Anteil beider Teile, gemessen von Monatsende zu Monatsende bis zum 24.12.2026. Ohne die Trendregel auf die eigene Mischung läge der größte Verlust bei 27,4 % statt 23,7 %, die Rendite bei 11,1 % statt 10,1 % im Jahr. Gälte dagegen ohne gültige Mischung immer der MSCI World, auch bei fallendem Trend, wären es 47,7 % größter Verlust und 8,3 % im Jahr.
+
+Die Idee hinter dem Trendfilter ist schlicht. Lange Abwärtsphasen beginnen selten aus heiterem Himmel, und wer unter einem fallenden Durchschnitt aussteigt, verpasst die größten Verluste. Der Preis sind Fehlsignale in Seitwärtsphasen. Am 30.10.2026 lag die Mischung 16,0 % über ihrem Durchschnitt der letzten 10 Monate. Ob 10 Monate auch für diese 15 ETFs passen, zeigt die [Gegenrechnung](gegenrechnung.md) mit 6, 8, 10 und 12 Monaten.
 
 ## 11. Rückblick
 
@@ -138,6 +144,16 @@ Der MSCI World und „alle 15 gleich“ laufen genauso, also mit TER, erstem Kau
 
 Seit November 2026 läuft gleichrangig der **ETF-Mix Balance** mit. An jedem Monatsende werden die 3 Sektoren und Faktoren mit der höchsten Rendite über die letzten 12 Monate zu gleichen Teilen gekauft. Liegt der MSCI World unter dem Durchschnitt seiner letzten 10 Monatsenden, gilt der Geldmarkt. Kosten und Umsetzung sind dieselben wie bei Fokus. Die Regel beruht auf der bekannten Momentum-Forschung und auf Faber (2007). Der Vergleich beider zeigt, ob die aufwendigere Suche nach der besten Rendite je Schwankung mehr bringt als eine Regel, die sich in einem Satz erklären lässt. Ab Ende 2001 lagen beide netto fast gleichauf (10,26 % gegen 10,22 % im Jahr), Balance mit dem kleineren größten Verlust (14,3 % gegen 23,7 %). Seit Januar 2024 lag Fokus vorn. Beide wurden mit Kenntnis dieser 25 Jahre gewählt. Belastbar ist erst der Vergleich ab November 2026, im November 2028 wird neu entschieden. Das Blatt 🧭 Rückblick zeigt daneben die Bruttowerte wie bis November 2026 (vom Monatsende bis zum nächsten Monatsende, Zins des Rechenfensters, ohne Kosten).
 
+**Größter Verlust, zwei Messweisen.** Alle bisher genannten größten Verluste sind von Monatsende zu Monatsende gemessen, sofern nichts anderes dabeisteht. Das übersieht Einbrüche innerhalb eines Monats. An den Schlussständen jedes Tages gemessen waren sie nach Kosten größer:
+
+| nach Kosten, seit Januar 2002 | an Tagesschlussständen | von Monatsende zu Monatsende | Hoch und Tief (Tageswerte) |
+|---|---|---|---|
+| ETF-Mix Fokus | 32,5 % | 23,7 % | 19.02. bis 23.03.2020 |
+| ETF-Mix Balance | 19,1 % | 14,3 % | 01.10. bis 25.12.2018 |
+| MSCI World | 53,6 % | 51,7 % | 15.06.2007 bis 09.03.2009 |
+
+Ohne ETF- und Handelskosten sind es 32,4 %, 18,8 % und 53,4 % an Tagesschlussständen. Datenstand 24.12.2026. Die LinkedIn-Folien zeigen seit Dezember 2026 den Tageswert nach Kosten.
+
 Zum Vergleich laufen zwei einfache Wege mit, der MSCI World allein und alle 15 ETFs zu gleichen Teilen. Stand 30.10.2026 standen netto +86,5 % für Fokus gegen +51,0 % für den MSCI World, +49,1 % für alle 15 gleich und +53,3 % für Balance. Vor Kosten und mit Kauf zum Monatsende wären es +93,9 %, +53,2 % und +51,6 %. Die Werte seit Januar 2024 stammen aus dem Rückblick ab Ende 2001, auf Ende Januar 2024 = 100 umgestellt. Ab Ende 2001 gerechnet kam Fokus netto auf 10,3 % im Jahr, der MSCI World auf 7,3 %. Fokus schichtet im Schnitt 462 % im Jahr um. Bei 0,2 % Handelskosten je Seite blieben rund 9,3 % im Jahr, bei 0,5 % rund 6,3 %.
 
 Wichtig für die Einordnung:
@@ -147,7 +163,7 @@ Wichtig für die Einordnung:
 - Die LinkedIn-Folie zeigt nur 33 Monate, ein kurzer Zeitraum. Erst die 298 Monate ab 2001 enthalten mehrere Abstürze.
 - Der Vorsprung ist statistisch nicht gesichert. Ab Ende 2001 lag Fokus netto 2,9 Prozentpunkte im Jahr vor dem MSCI World. Der t-Wert nach Newey-West liegt bei 1,17, als gesichert gilt ein Wert ab etwa 2. Fast der ganze Vorsprung stammt aus 2002 bis 2008 mit 11,6 Prozentpunkten im Jahr. 2009 bis 2014 lag Fokus 2,0 Prozentpunkte zurück, 2015 bis 2020 3,9 Prozentpunkte, 2021 bis 2026 lag er 3,6 Prozentpunkte vorn. Über je 5 Jahre gerechnet lag er nur in 44 % der Zeitfenster vor dem MSCI World.
 - Die fünf Faktorindizes gibt es erst seit 2008 bis 2014. Laut den Factsheets von MSCI startete Low Volatility am 14.04.2008, Momentum am 11.12.2013, Nebenwerte am 25.07.2014, Value und Qualität am 11.08.2014. Die Stände davor hat MSCI nachträglich berechnet. In 38 der 298 Monate enthielt Fokus einen Faktor vor dessen Start, bis August 2014 im Schnitt 19 % der Mischung. Ab dem 29.08.2014, als alle Indizes liefen, kam Fokus netto auf 12,0 % im Jahr, der MSCI World auf 11,9 %.
-- Die einfache Regel von Balance war über 25 Jahre gleich gut. Balance kam netto auf 10,2 % im Jahr gegen 10,3 % für Fokus, mit 14,3 % statt 23,7 % größtem Verlust. Ab August 2014 lag Fokus vorn (12,0 % gegen 8,9 % im Jahr). Warum Fokus und Balance so verschieden verlaufen, zeigt der [Prüfbericht](pruefbericht.md#fokus-gegen-balance).
+- Die einfache Regel von Balance war über 25 Jahre gleich gut. Balance kam netto auf 10,2 % im Jahr gegen 10,3 % für Fokus, mit 14,3 % statt 23,7 % größtem Verlust von Monatsende zu Monatsende (19,1 % statt 32,5 % an Tagesschlussständen). Ab August 2014 lag Fokus vorn (12,0 % gegen 8,9 % im Jahr). Warum Fokus und Balance so verschieden verlaufen, zeigt der [Prüfbericht](pruefbericht.md#fokus-gegen-balance).
 
 ## 12. Grenzen
 
@@ -165,7 +181,7 @@ Wichtig für die Einordnung:
 | Rendite je Schwankung | Rendite über dem Zins je Einheit Schwankung, in der Fachsprache Sharpe Ratio |
 | Korrelation | Wie gleichförmig zwei Kurse laufen, von −1 bis +1 |
 | Block-Bootstrap | Neue Jahre aus zufällig gezogenen Blöcken der echten Daten |
-| PSR | Wahrscheinlichkeit, dass der Vorsprung echt ist |
+| PSR | Geschätzte Wahrscheinlichkeit, dass die Mischung im Mittel mehr Rendite bringt als der MSCI World, aus der Differenz der Tagesrenditen |
 | DSR | PSR mit Abzug für das Durchprobieren vieler Mischungen |
 | Durchschnitt der letzten 10 Monate | Durchschnitt der letzten 10 Monatsendwerte, Grundlage der Trendregel |
 | Max. Verlust | Größter Verlust vom Höchststand im Fenster |

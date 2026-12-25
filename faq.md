@@ -24,17 +24,19 @@ Man zieht von der Rendite den Zins ab, den es ohne Risiko gegeben hätte, und te
 
 ## Warum „1.000-mal neu gemischt“? Was haben 1.000 Jahre mit 12 Monaten zu tun?
 
-Nichts, deshalb heißt es jetzt Zufallstest. Die rund 261 Tagesrenditen der letzten 12 Monate werden in Stücke zu je 10 Tagen geschnitten und 1.000-mal in zufälliger Reihenfolge neu zusammengesetzt. Jede dieser Varianten besteht aus echten Tagen, nur in anderer Abfolge. In jeder Variante wird die Rendite je Schwankung von Fokus mit der des MSCI World verglichen. Lag Fokus in 993 von 1.000 Varianten vorn (Oktober 2026), hängt sein Vorsprung nicht an ein paar Glückstagen. Das Verfahren heißt Block-Bootstrap (Künsch 1989).
+Nichts, deshalb heißt es jetzt Zufallstest. Die rund 261 Tagesrenditen der letzten 12 Monate werden in Stücke zu je 10 Tagen geschnitten und 1.000-mal in zufälliger Reihenfolge neu zusammengesetzt. Jede dieser Varianten besteht aus echten Tagen, nur in anderer Abfolge. In jeder Variante wird die Rendite je Schwankung von Fokus mit der des MSCI World verglichen. Lag Fokus in 993 von 1.000 Varianten vorn (Oktober 2026), hängt sein Vorsprung in diesem Jahr nicht an ein paar einzelnen Tagen. Das Verfahren heißt Block-Bootstrap (Künsch 1989).
+
+Ein Beleg für einen echten Vorteil ist das nicht. Fokus wird aus denselben 12 Monaten ausgesucht, an denen er geprüft wird. In einer Gegenprobe mit 598 künstlichen Jahren, in denen kein Index einen echten Vorteil hatte, bestand trotzdem in 71% der Fälle eine Mischung den Test. Mit den echten Daten waren es 84% der Monatsenden. Glück lässt sich mit diesem Test also nicht ausschließen.
 
 ## Was bedeuten die 94,5% auf der Methoden-Folie?
 
-Wer 575 Mischungen durchprobiert, findet fast immer eine, die zufällig gut aussieht. Die Deflated Sharpe Ratio (Bailey und López de Prado 2014) hebt deshalb die Messlatte auf den Wert, den der beste von 575 reinen Zufallsversuchen erreichen würde. Übrig bleibt die Wahrscheinlichkeit, dass der Vorsprung mehr ist als ein Zufallstreffer. Am 30.10.2026 lag sie bei 94,5%.
+Wer 575 Mischungen durchprobiert, findet fast immer eine, die zufällig gut aussieht. Die Deflated Sharpe Ratio (Bailey und López de Prado 2014) hebt deshalb die Messlatte auf den Wert, den der beste von 575 reinen Zufallsversuchen erreichen würde. Übrig bleibt eine geschätzte Wahrscheinlichkeit, dass Fokus in diesen 12 Monaten mehr Rendite brachte als der MSCI World. Am 30.10.2026 lag sie bei 94,5%. Gemessen wird die Differenz der Tagesrenditen, also mehr Rendite und nicht mehr Rendite je Schwankung. Auch dieser Wert stützt sich nur auf das Jahr, aus dem Fokus ausgesucht wurde, und sagt nichts über das nächste.
 
 ## Warum 10 Monate bei der Trendregel und nicht 12?
 
 Die Regel stammt aus der Studie „A Quantitative Approach to Tactical Asset Allocation“ von Mebane Faber (2007). Sie vergleicht den Kurs mit dem Durchschnitt der letzten 10 Monatsschlusskurse, was grob der bekannten 200-Tage-Linie entspricht. Die Studie wurde vielfach nachgerechnet, und der Autor hat sie später mit neueren Daten aktualisiert.
 
-Für die 15 ETFs wurde zusätzlich nachgerechnet, wie sich 6, 8, 10 und 12 Monate und eine Variante ohne Trendregel geschlagen hätten. Über den Zeitraum ab Dezember 2001 senken 6 bis 12 Monate den größten Verlust nach Kosten von 50,1% ohne Regel auf 20,7 bis 23,7%. Die Rendite liegt bei allen zwischen 10,1 und 10,3% im Jahr. Die Wahl von 10 ist also kein Glückstreffer, aber auch nicht besser als 8 oder 12. Die Tabelle steht in der [Gegenrechnung](gegenrechnung.md).
+Für die 15 ETFs wurde zusätzlich nachgerechnet, wie sich 6, 8, 10 und 12 Monate und eine Variante ohne Trendregel geschlagen hätten. Über den Zeitraum ab Dezember 2001 senken 6 bis 12 Monate den größten Verlust nach Kosten von 50,1% ohne Regel auf 20,7 bis 23,7%, gemessen von Monatsende zu Monatsende. „Ohne Regel“ heißt dort auch, dass ohne gültige Mischung immer der MSCI World gilt. Fast der ganze Unterschied kommt aus diesem Teil ([Methodik, Abschnitt 10](methodik.md#10-trendregel)). Die Rendite liegt bei allen zwischen 10,1 und 10,3% im Jahr. Die Wahl von 10 ist also kein Glückstreffer, aber auch nicht besser als 8 oder 12. Die Tabelle steht in der [Gegenrechnung](gegenrechnung.md).
 
 ## Schaut der Rückblick in die Zukunft?
 
@@ -62,22 +64,22 @@ Im Rückblick ja, Steuern nein. Seit November 2026 kauft der Rückblick am Hande
 
 Belegen lässt sich das nicht. Nach Kosten kam Fokus ab Ende 2001 auf 10,3% im Jahr, der MSCI World auf 7,3%. Der Abstand ist statistisch nicht gesichert und stammt fast ganz aus den Jahren 2002 bis 2008. Danach lag mal der eine, mal der andere vorn. Ein Teil der frühen Jahre beruht außerdem auf Faktorindizes, die MSCI erst 2008 bis 2014 gestartet und davor nachträglich berechnet hat. Ab August 2014, als alle Indizes liefen, lagen Fokus und MSCI World fast gleichauf.
 
-| nach Kosten, im Jahr | ab Ende 2001 | ab August 2014 | größter Verlust ab 2001 |
-|---|---|---|---|
-| ETF-Mix Fokus | 10,3% | 12,0% | 23,7% |
-| ETF-Mix Balance | 10,2% | 8,9% | 14,3% |
-| MSCI World mit Trendregel (Faber) | 8,5% | 7,3% | 16,4% |
-| MSCI World | 7,3% | 11,9% | 51,7% |
+| nach Kosten, im Jahr | ab Ende 2001 | ab August 2014 | größter Verlust ab 2001, Monatsenden | größter Verlust ab 2001, Tageswerte |
+|---|---|---|---|---|
+| ETF-Mix Fokus | 10,3% | 12,0% | 23,7% | 32,5% |
+| ETF-Mix Balance | 10,2% | 8,9% | 14,3% | 19,1% |
+| MSCI World mit Trendregel (Faber) | 8,5% | 7,3% | 16,4% | 20,3% |
+| MSCI World | 7,3% | 11,9% | 51,7% | 53,6% |
 
-Fokus fällt in schweren Abstürzen weniger tief, weil die Trendregel aussteigt. Balance, in einem Satz erklärt, war über 25 Jahre genauso gut. Ob die aufwendigere Rechnung etwas bringt, zeigt erst der Vergleich ab November 2026. Die Einzelheiten stehen in der [Methodik, Abschnitt 11](methodik.md#11-rückblick), die Prüfung aller Zahlen mit Grafiken im [Prüfbericht](pruefbericht.md).
+In den langen Abstürzen 2002 und 2008 fiel Fokus weniger tief als der MSCI World. Meist bestand dann keine Mischung die Prüfungen und es galt der Geldmarkt, weil auch der MSCI World unter seinem Durchschnitt lag. Die Trendregel auf die eigene Mischung griff nur an 7 von 299 Monatsenden. Schnelle Einbrüche innerhalb eines Monats fängt das nicht ab, von Februar bis März 2020 verlor Fokus 32,5%. Balance, in einem Satz erklärt, war über 25 Jahre genauso gut. Ob die aufwendigere Rechnung etwas bringt, zeigt erst der Vergleich ab November 2026. Die Einzelheiten stehen in der [Methodik, Abschnitt 11](methodik.md#11-rückblick), die Prüfung aller Zahlen mit Grafiken im [Prüfbericht](pruefbericht.md).
 
 ## Kann man zwischen Fokus und Balance wechseln, je nachdem wer gerade vorn liegt?
 
-Im Rückblick hat das nicht geholfen. Wer jeweils der Regel folgte, die in den letzten 12 Monaten vorn lag, kam auf 9,4% im Jahr und damit schlechter weg als mit Fokus oder Balance allein. Ob Fokus als Nächstes vorn liegt, lässt sich aus seinem bisherigen Vorsprung kaum ablesen. 16 Wechselregeln wurden geprüft, die beste kam auf 11,3%, aber dieser Wert ist beim Durchprobieren so vieler Regeln auch ohne echten Vorteil zu erwarten. Alle Regeln und Prüfungen stehen im [Prüfbericht zu Wechsel und Kombi](varianten.md).
+Im Rückblick hat das nicht geholfen. Wer jeweils der Regel folgte, die in den letzten 12 Monaten vorn lag, kam auf 9,4% im Jahr und damit schlechter weg als mit Fokus oder Balance allein. Ob Fokus als Nächstes vorn liegt, lässt sich aus seinem bisherigen Vorsprung kaum ablesen. 16 Wechselregeln wurden geprüft, die beste kam auf 11,3%, aber dieser Wert ist beim Durchprobieren so vieler Regeln auch ohne echten Vorteil zu erwarten. Eine zweite Prüfung mit 21 Regeln und US-Daten ab 1928 bestätigt das, keine Regel bestand in beiden Datensätzen. Alle Regeln und Prüfungen stehen im [Prüfbericht zu Wechsel und Kombi](varianten.md).
 
 ## Was ist die Kombi aus Fokus und Balance?
 
-Statt zu wechseln, hält die Kombi jeden Monat halb die Anteile von Fokus und halb die von Balance. Im Rückblick kam sie netto auf 10,4% im Jahr bei 15,0% größtem Verlust, vor und nach 2014 fast gleich. Weil beide nicht im Gleichschritt laufen, gleichen sich ihre schwachen Phasen teilweise aus. Die genaue Aufteilung spielt dabei kaum eine Rolle ([Prüfbericht](varianten.md#warum-die-kombi-trägt)). Die Kombi ist nur ein Ergebnis dieser Prüfung und wird nicht als eigener Mix angeboten.
+Statt zu wechseln, hält die Kombi jeden Monat halb die Anteile von Fokus und halb die von Balance. Im Rückblick kam sie netto auf 10,4% im Jahr bei 15,0% größtem Verlust von Monatsende zu Monatsende, vor und nach 2014 fast gleich. Weil beide nicht im Gleichschritt laufen, gleichen sich ihre schwachen Phasen teilweise aus. Die genaue Aufteilung spielt dabei kaum eine Rolle ([Prüfbericht](varianten.md#warum-die-kombi-trägt)). Die Kombi ist nur ein Ergebnis dieser Prüfung und wird nicht als eigener Mix angeboten.
 
 ## Ist das eine Empfehlung?
 

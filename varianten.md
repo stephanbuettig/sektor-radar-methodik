@@ -9,14 +9,16 @@ Der [erste Prüfbericht](pruefbericht.md) hat gezeigt, dass der ETF-Mix Fokus un
 
 > Keine Anlageberatung. Alle Zahlen beschreiben die Vergangenheit und sind eine Modellrechnung. Je mehr Regeln man an denselben Daten ausprobiert, desto eher sieht eine davon zufällig gut aus. Diese Seite nennt deshalb jede getestete Regel, auch die schlechten.
 
+> **Nachtrag vom 25.12.2026.** Alle größten Verluste auf dieser Seite sind von Monatsende zu Monatsende gemessen. An Tagesschlussständen waren es nach Kosten 32,5% bei Fokus (Februar bis März 2020), 19,1% bei Balance (Oktober bis Dezember 2018) und 53,6% beim MSCI World. Am selben Tag wurde die Frage nach dem Wechsel mit 21 Regeln und US-Daten ab 1928 noch einmal geprüft, das Ergebnis steht im Abschnitt [Zweite Prüfung](#zweite-prüfung-mit-us-daten-ab-1928).
+
 ## Kurzfassung
 
 | Frage | Ergebnis |
 |---|---|
 | Gibt es Börsenphasen, in denen eine der beiden Regeln verlässlich vorn liegt? | Nicht nachweisbar. In unruhigen Phasen lag Balance im Schnitt leicht vorn, aber der Unterschied ist so klein und so unregelmäßig, dass er Zufall sein kann. |
 | Lohnt es, zu der Regel zu wechseln, die gerade vorn liegt? | Nein. Wer der Regel folgte, die in den letzten 12 Monaten vorn lag, kam auf 9,4% im Jahr und damit schlechter weg als mit Fokus oder Balance allein (10,3% und 10,2%). |
-| Gibt es eine Wechselregel, die besser war? | Im Rückblick ja, die beste kam auf 11,3% im Jahr. Unter 16 getesteten Regeln ist ein solcher Wert aber auch ohne echten Vorteil zu erwarten. |
-| Was hat zuverlässig funktioniert? | Beide Regeln zur Hälfte zu halten. Diese Kombi kam auf 10,4% im Jahr bei 15,0% größtem Verlust, vor und nach 2014 gleichmäßig, ohne eine einzige zusätzliche Annahme. |
+| Gibt es eine Wechselregel, die besser war? | Im Rückblick ja, die beste kam auf 11,3% im Jahr. Unter 16 getesteten Regeln ist ein solcher Wert aber auch ohne echten Vorteil zu erwarten. In der zweiten Prüfung vom 25.12.2026 hielt diese Regel nicht, und keine von 21 Regeln bestand. |
+| Was ist besser als wählen? | Beide Regeln zur Hälfte zu halten. Keine Wechselregel war in beiden Datensätzen besser. Ein Vorteil gegenüber Balance allein ist damit nicht belegt. Die Kombi kam auf 10,4% im Jahr bei 15,0% größtem Verlust, vor und nach 2014 gleichmäßig, ohne eine einzige zusätzliche Annahme. |
 
 ## Die Ausgangslage
 
@@ -98,7 +100,44 @@ Die Kombi ist nur ein Ergebnis dieser Prüfung und wird nicht als eigener Mix an
 
 ## Die Trendweiche
 
-Unter den Wechselregeln ist die Trendweiche die einzige mit einer klaren Begründung. Sie behebt die größte Schwäche von Fokus aus dem [ersten Prüfbericht](pruefbericht.md#drei-gründe-für-die-unterschiede). Fokus steigt erst aus, wenn seine eigenen Sektoren fallen, die Trendweiche schon, wenn der Gesamtmarkt fällt. Damit sank der größte Verlust von 23,7% auf 14,5%, die Rendite lag bei 10,6% im Jahr. Gegen die Kombi ist auch dieser Vorsprung nicht gesichert (t-Wert 0,21), und ab 2014 lag die Trendweiche mit 10,4% knapp hinter ihr.
+Unter den Wechselregeln ist die Trendweiche die einzige mit einer klaren Begründung. Sie behebt die größte Schwäche von Fokus aus dem [ersten Prüfbericht](pruefbericht.md#drei-gründe-für-die-unterschiede). Fokus steigt erst aus, wenn seine eigenen Sektoren fallen, die Trendweiche schon, wenn der Gesamtmarkt fällt. Damit sank der größte Verlust von 23,7% auf 14,5%, die Rendite lag bei 10,6% im Jahr. Gegen die Kombi ist auch dieser Vorsprung nicht gesichert (t-Wert 0,21), und ab 2014 lag die Trendweiche mit 10,4% knapp hinter ihr. In den US-Daten ab 1928 blieb sie deutlich hinter der Kombi ([Zweite Prüfung](#zweite-prüfung-mit-us-daten-ab-1928)).
+
+## Zweite Prüfung mit US-Daten ab 1928
+
+Stand 25.12.2026. Die erste Prüfung hatte nur die Jahre seit 2002, und an diesen Jahren wurden die Regeln auch ausgesucht. Deshalb liefen jetzt 21 Wechselregeln auf zwei Datensätzen, auf den MSCI-Indizes (299 Monate, 2002 bis November 2026) und auf zehn US-Branchen aus der Datenbank von Kenneth French (888 Monate, 1928 bis 2001). Regeln und Kriterien standen vor dem ersten Lauf fest. Die Kosten des Wechsels sind enthalten, Signale nutzen nur Daten bis zum Monatsende.
+
+Eine Regel galt nur dann als Verbesserung, wenn sie alle vier Bedingungen erfüllt:
+
+1. In beiden Datensätzen mehr Rendite je Schwankung als Balance und als die Kombi.
+2. In keinem Datensatz weniger Rendite als die Kombi.
+3. In mindestens 3 von 4 Abschnitten der US-Daten mehr Rendite je Schwankung als die Kombi.
+4. Eine Wahrscheinlichkeit unter 5% in der Prüfung nach White (2000) auf den US-Daten.
+
+**Ergebnis. Keine der 21 Regeln besteht.** Schon die dritte Bedingung erfüllt keine.
+
+| nach Kosten | US im Jahr | US Rendite je Schwankung | MSCI im Jahr | MSCI Rendite je Schwankung |
+|---|---|---|---|---|
+| nur Balance | 11,7% | 0,59 | 10,0% | 0,88 |
+| nur Fokus | 11,8% | 0,55 | 10,1% | 0,76 |
+| **Kombi 50/50** | **11,9%** | **0,60** | **10,2%** | **0,88** |
+| Abstand zum Hoch (beste in den US-Daten) | 12,6% | 0,62 | 10,3% | 0,81 |
+| Trendweiche (beste in den MSCI-Daten) | 11,1% | 0,54 | 10,4% | 0,92 |
+| Vorreiter 12 Monate | 12,4% | 0,61 | 9,5% | 0,77 |
+| lernende Gewichte | 11,7% | 0,58 | 10,1% | 0,89 |
+| Prognosemodell mit 9 Merkmalen, stufenlos | 11,9% | 0,59 | 10,2% | 0,87 |
+| *perfekte Voraussicht je Monat, unerreichbar* | 22,2% | 1,18 | 19,6% | 1,60 |
+
+„Beste“ meint die höchste Rendite je Schwankung. Fokus ist für die US-Daten nachgebaut. Neu gegenüber der ersten Prüfung sind unter anderem lernende Gewichte, die laufend mehr auf die bisher bessere Regel setzen, und ein Prognosemodell, das aus neun Merkmalen wie Schwankung, Trend und bisherigem Vorsprung schätzt, wer im nächsten Monat vorn liegt.
+
+- **Was in einem Datensatz gut war, war es im anderen nicht.** Die Rangfolge der Regeln hängt zwischen beiden nicht zusammen (Rangkorrelation −0,11).
+- **Die beste Regel ist nicht besser als Zufall.** Die Prüfung nach White ergibt 97% in den US-Daten und fast 100% in den MSCI-Daten.
+- **Die Regeln treffen zu selten.** Sie wählten in 44 bis 54% der Monate den besseren Mix. Rund 53% wären bei monatlichem Wechsel nötig, um mit der Kombi gleichzuziehen, rund 60% für etwa 1,5 Prozentpunkte mehr im Jahr.
+- **Der Vorsprung hält nicht an.** Der monatliche Abstand zwischen Fokus und Balance sagt nichts über den Abstand 1, 3 oder 12 Monate später (Korrelation −0,04 bis 0,01).
+- **„Unruhe“ hält nicht.** Die beste Regel der ersten Prüfung hängt an der Fensterlänge. Mit 63 und 250 statt 65 und 261 Handelstagen fällt sie in den MSCI-Daten von 11,1% auf 10,0% im Jahr. In den US-Daten lag sie in allen 20 geprüften Kombinationen der Fenster hinter der Kombi.
+
+**Was das für die Kombi heißt.** Beide Regeln zu halten bleibt besser begründet, als zwischen ihnen zu wählen. Ein Vorteil gegenüber Balance allein ist nicht belegt, die Rendite je Schwankung ist praktisch gleich (0,60 gegen 0,59 und 0,88 gegen 0,88). In den US-Daten war der größte Verlust der Kombi sogar höher, 55,0% gegen 47,9% bei Balance, von Monatsende zu Monatsende.
+
+US-Branchen sind andere Bausteine als die 15 MSCI-Indizes und enthalten keine Faktoren. Handelskosten von 0,1% je Seite sind für die Zeit vor 2001 zu niedrig, sie dienen nur dem gleichen Maßstab. Steuern fehlen.
 
 ## Grenzen
 
@@ -109,10 +148,11 @@ Unter den Wechselregeln ist die Trendweiche die einzige mit einer klaren Begrün
 
 ## Wie gerechnet wurde
 
-Die Entscheidungen von Fokus und Balance stammen aus dem Lauf des Programmcodes vom 04.11.2026 ([erster Prüfbericht](pruefbericht.md#wie-geprüft-wurde)). Jede Wechselregel und die Kombi wurden aus diesen Anteilen neu gerechnet, mit denselben Kosten und mit Umschichtung beim Wechsel. Signale nutzen nur Indexstände bis zum jeweiligen Monatsende. Die t-Werte sind nach Newey-West mit 12 Monaten Verzögerung gerechnet.
+Die Entscheidungen von Fokus und Balance stammen aus dem Lauf des Programmcodes vom 04.11.2026 ([erster Prüfbericht](pruefbericht.md#wie-geprüft-wurde)). Jede Wechselregel und die Kombi wurden aus diesen Anteilen neu gerechnet, mit denselben Kosten und mit Umschichtung beim Wechsel. Signale nutzen nur Indexstände bis zum jeweiligen Monatsende. Die t-Werte sind nach Newey-West mit 12 Monaten Verzögerung gerechnet. Die zweite Prüfung rechnet mit denselben Kosten und demselben Kauftag auf dem Datenstand vom 24.12.2026.
 
 ## Quellen
 
+- Kenneth R. French, Data Library, 10 Industry Portfolios und Fama/French Factors, tägliche Daten, Tuck School of Business.
 - Halbert White (2000), A Reality Check for Data Snooping, Econometrica 68(5), S. 1097–1126.
 - Mebane T. Faber (2007), A Quantitative Approach to Tactical Asset Allocation, Journal of Wealth Management 9(4), S. 69–79.
 - Tobias J. Moskowitz, Mark Grinblatt (1999), Do Industries Explain Momentum?, Journal of Finance 54(4), S. 1249–1290.
